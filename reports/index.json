@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-211420-drby",
+      "title": "Five Point Five Com",
+      "commanders": [
+        "Five Point Five Com"
+      ],
+      "guild": {
+        "id": "7ADEF17B-70E8-EE11-8467-122223FBD123",
+        "name": "Sanguis Vindictae",
+        "tag": "sV"
+      },
+      "dateStart": "2026-12-19T20:14:20.000Z",
+      "dateEnd": "2026-12-19T21:00:47.040Z",
+      "dateLabel": "19.12.2026, 21:14:20 - 19.12.2026, 22:00:47",
+      "url": "https://Metah123.github.io/Metah/?report=20261219-211420-drby",
+      "publishedBy": "Metah123",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 35,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 47,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261218-203529-u5hz",
       "title": "Z X Rrr",
       "commanders": [
